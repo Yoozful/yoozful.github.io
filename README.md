@@ -12,7 +12,7 @@ Local preview: serve this directory with a static HTTP server.
 GitHub Pages: deploy the repository root from the main branch.
 
 App descriptions and support links were checked against current local app sources and the public Touch 25 listing on 2026-11-25.
-Touch 25 uses its existing public Play listing. Other apps are marked in testing; no general download availability is claimed.
+Touch 25 and TileTen link to their public Google Play listings. TileTen's public listing and Install button were verified on 2026-12-09. Shotray and One Blank remain marked in testing; no general download availability is claimed for them.
 Screens are representative app captures and may differ from later releases.
 
 No custom domain has been selected or configured. Do not add CNAME until domain ownership and DNS are ready.
